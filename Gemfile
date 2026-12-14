@@ -10,7 +10,7 @@ gem 'simpleidn', '~> 0.3.0' # For punycode
 gem 'activerecord', '~> 7.2', '>= 7.2.2.2'
 gem 'daemons', '~> 1.4.1'
 gem 'dotenv'
-gem 'pg', '~> 1.7.0'
+gem 'pg', '~> 1.7.1'
 
 group :development do
   gem 'rubocop'
